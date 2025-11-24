@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nlp-signal-comm-chain"
+version = "0.1.0"
+description = "NLP + signal processing demo for a communication chain with LLM-ready integration."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "matplotlib",
+    "nltk",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
